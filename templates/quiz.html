@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block title %}CodeLearn - Quiz{% endblock %}
+
+{% block content %}
+  <header class="section-header">
+    <h2>Quiz Module</h2>
+    <p>Test your understanding with quick multiple-choice questions.</p>
+  </header>
+
+  <div id="quiz-area" class="quiz-wrapper fade-in-up">
+
+    <!-- 🔵 Progress Bar -->
+    <div class="quiz-progress-bar">
+      <div id="quiz-progress-fill"></div>
+    </div>
+
+    <div id="question-box" class="quiz-card">
+      <p class="quiz-progress" id="quiz-progress"></p>
+      <h3 id="q-text">Loading questions...</h3>
+
+      <div id="options" class="options-list"></div>
+
+      <div class="quiz-controls">
+        <button id="submit-btn" class="btn primary-btn small">Submit Answer</button>
+        <button id="next-q-btn" class="btn ghost-btn small">Next Question</button>
+      </div>
+
+      <p id="feedback" class="feedback-text"></p>
+    </div>
+
+    <div id="score-box" class="quiz-card center-text" style="display:none;">
+      <h3>Quiz Complete 🎉</h3>
+      <p id="final-score"></p>
+      <p class="hint-text">Tip: Revisit the Learn section to strengthen weak topics.</p>
+
+      <div class="quiz-controls">
+        <a href="{{ url_for('learn') }}" class="btn primary-btn small">Back to Learn</a>
+        <a href="{{ url_for('home') }}" class="btn ghost-btn small">Home</a>
+      </div>
+    </div>
+
+  </div>
+{% endblock %}
+
+{% block scripts %}
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+{% endblock %}

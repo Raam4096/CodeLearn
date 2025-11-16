@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "question": "What does the print() function do in Python?",
+    "options": ["Displays output on the screen", "Takes user input", "Stops program execution", "Creates a variable"],
+    "answer_index": 0
+  },
+  {
+    "id": 2,
+    "question": "Python is known for being:",
+    "options": ["Difficult to learn", "A low-level language", "Easy and readable", "Only used for gaming"],
+    "answer_index": 2
+  },
+  {
+    "id": 3,
+    "question": "Which of the following is a valid variable name?",
+    "options": ["1value", "first_name", "first-name", "class"],
+    "answer_index": 1
+  },
+  {
+    "id": 4,
+    "question": "What type of value is 23.5?",
+    "options": ["int", "float", "string", "boolean"],
+    "answer_index": 1
+  },
+  {
+    "id": 5,
+    "question": "Which operator is used for addition in Python?",
+    "options": ["+", "-", "=", "*"],
+    "answer_index": 0
+  },
+  {
+    "id": 6,
+    "question": "What will be the output of: print(10 > 3)?",
+    "options": ["3", "True", "10", "False"],
+    "answer_index": 1
+  },
+  {
+    "id": 7,
+    "question": "Which keyword is used for a conditional statement?",
+    "options": ["check", "if", "when", "switch"],
+    "answer_index": 1
+  },
+  {
+    "id": 8,
+    "question": "What is the correct structure of an if-else block?",
+    "options": ["if/otherwise", "if/else", "when/else", "true/false"],
+    "answer_index": 1
+  },
+  {
+    "id": 9,
+    "question": "Which function returns a sequence of numbers?",
+    "options": ["list()", "range()", "seq()", "loop()"],
+    "answer_index": 1
+  },
+  {
+    "id": 10,
+    "question": "Which loop runs until a condition becomes false?",
+    "options": ["for loop", "while loop", "repeat loop", "range loop"],
+    "answer_index": 1
+  },
+  {
+    "id": 11,
+    "question": "Which keyword is used to define a function?",
+    "options": ["function", "def", "func", "create"],
+    "answer_index": 1
+  },
+  {
+    "id": 12,
+    "question": "What is the output of a function called?",
+    "options": ["Result", "Return value", "Output variable", "Expression"],
+    "answer_index": 1
+  },
+  {
+    "id": 13,
+    "question": "Which of the following is a list?",
+    "options": ["{1, 2, 3}", "(1, 2, 3)", "[1, 2, 3]", "<1, 2, 3>"],
+    "answer_index": 2
+  },
+  {
+    "id": 14,
+    "question": "How do you add a new item to a list?",
+    "options": ["add()", "push()", "append()", "insert()"],
+    "answer_index": 2
+  },
+  {
+    "id": 15,
+    "question": "What does a dictionary store data as?",
+    "options": ["Only values", "Key-value pairs", "Sorted numbers", "Character lists"],
+    "answer_index": 1
+  },
+  {
+    "id": 16,
+    "question": "Which of these is a dictionary?",
+    "options": ["['name', 'age']", "{'name': 'Alex', 'age': 21}", "(name, age)", "<name: age>"],
+    "answer_index": 1
+  },
+  {
+    "id": 17,
+    "question": "Which mode is used to write to a file in Python?",
+    "options": ["'a'", "'r'", "'w'", "'x'"],
+    "answer_index": 2
+  },
+  {
+    "id": 18,
+    "question": "Which function is used to open a file?",
+    "options": ["read()", "file()", "open()", "load()"],
+    "answer_index": 2
+  },
+  {
+    "id": 19,
+    "question": "What does the 'with open(...) as f:' block do?",
+    "options": ["Creates a loop", "Ensures the file closes automatically", "Runs code faster", "Defines a dictionary"],
+    "answer_index": 1
+  },
+  {
+    "id": 20,
+    "question": "Which of the following is true about Python?",
+    "options": ["It cannot work with files", "It is only used for web apps", "It supports OOP, ML, Web, Automation, and more", "It is only used for beginners"],
+    "answer_index": 2
+  }
+]

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>{% block title %}CodeLearn{% endblock %}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="app-body">
+
+  <!-- Background Glow -->
+  <div class="gradient-bg"></div>
+
+  <!-- ⭐ TOP NAVBAR -->
+  <header class="top-nav">
+    <div class="nav-brand">
+      <span class="logo-circle">C</span>
+      <span class="logo-text">Code<span>Learn</span></span>
+    </div>
+
+    <nav class="nav-links">
+      <a href="{{ url_for('home') }}" class="nav-link {% if active_page=='home' %}active{% endif %}">Home</a>
+      <a href="{{ url_for('learn') }}" class="nav-link {% if active_page=='learn' %}active{% endif %}">Learn</a>
+      <a href="{{ url_for('quiz') }}" class="nav-link {% if active_page=='quiz' %}active{% endif %}">Quiz</a>
+    </nav>
+  </header>
+
+  <!-- ⭐ PAGE WRAPPER -->
+  <main class="page-wrapper fade-in-up">
+    <section class="card">
+      {% block content %}{% endblock %}
+    </section>
+  </main>
+
+  <!-- ⭐ FOOTER -->
+  <footer class="footer">
+    <small>© 2025 CodeLearn • Built with Flask & JSON</small>
+  </footer>
+
+  <!-- ⭐ TOAST -->
+  <div id="toast">Code executed successfully ✔️</div>
+
+  {% block scripts %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Introduction to Python",
+    "content": "Python is a simple and powerful programming language used for web development, data science, automation, and AI. It focuses on readability and productivity. Every Python program begins with writing simple instructions called statements.",
+    "example_code": "print('Welcome to Python Programming!')\nprint('Learning step by step improves confidence.')"
+  },
+  {
+    "id": 2,
+    "title": "Printing Output",
+    "content": "The print() function displays text or values on the screen. It is commonly used for showing messages or debugging programs.",
+    "example_code": "print('Hello, World!')\nprint('Total:', 10 + 5)"
+  },
+  {
+    "id": 3,
+    "title": "Variables and Data Types",
+    "content": "Variables store data values. Python has built-in data types like int, float, string, and boolean. You don’t need to declare the type explicitly; Python detects it automatically.",
+    "example_code": "age = 21\nprice = 199.99\nname = 'Alex'\nis_active = True\n\nprint(name, 'is', age, 'years old.')"
+  },
+  {
+    "id": 4,
+    "title": "Operators in Python",
+    "content": "Operators are symbols used to perform operations. Python provides arithmetic operators (+, -, *, /), comparison operators (==, >, <), and logical operators (and, or, not).",
+    "example_code": "a = 10\nb = 3\nprint('Addition:', a + b)\nprint('a > b:', a > b)\nprint('a > 5 and b < 5:', a > 5 and b < 5)"
+  },
+  {
+    "id": 5,
+    "title": "Conditional Statements (if, elif, else)",
+    "content": "Conditional statements help you make decisions in a program. Python executes different blocks of code based on conditions.",
+    "example_code": "score = 72\nif score >= 90:\n    print('Grade: A')\nelif score >= 75:\n    print('Grade: B')\nelse:\n    print('Grade: C')"
+  },
+  {
+    "id": 6,
+    "title": "Loops (for and while)",
+    "content": "Loops repeat a block of code multiple times. Use for-loops to iterate through sequences and while-loops to execute until a condition becomes false.",
+    "example_code": "print('For Loop:')\nfor i in range(1, 6):\n    print(i)\n\nprint('While Loop:')\ncount = 1\nwhile count <= 5:\n    print(count)\n    count += 1"
+  },
+  {
+    "id": 7,
+    "title": "Functions",
+    "content": "Functions are reusable blocks of code used to perform specific tasks. They make programs cleaner and easier to maintain.",
+    "example_code": "def greet(name):\n    print('Hello,', name)\n\ngreet('Jordan')\ngreet('Emily')"
+  },
+  {
+    "id": 8,
+    "title": "Lists and List Operations",
+    "content": "Lists store multiple items in a single variable. They support indexing, slicing, and methods like append(), remove(), and sort().",
+    "example_code": "fruits = ['apple', 'banana', 'orange']\nfruits.append('mango')\nprint('Fruits:', fruits)\nprint('First fruit:', fruits[0])"
+  },
+  {
+    "id": 9,
+    "title": "Dictionaries",
+    "content": "Dictionaries store data in key-value pairs. They are used to represent real-world structured data like user profiles or product information.",
+    "example_code": "student = {\n    'name': 'Sophia',\n    'age': 20,\n    'course': 'Computer Science'\n}\nprint(student['name'])\nstudent['age'] = 21\nprint(student)"
+  },
+  {
+    "id": 10,
+    "title": "File Handling Basics",
+    "content": "Python allows reading and writing files. This is useful for saving data, logs, or reports.",
+    "example_code": "with open('sample.txt', 'w') as file:\n    file.write('Hello from Python!')\n\nwith open('sample.txt', 'r') as file:\n    content = file.read()\n    print(content)"
+  }
+]

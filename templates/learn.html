@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+
+{% block title %}CodeLearn - Learn{% endblock %}
+
+{% block content %}
+
+<header class="section-header">
+  <h2>Learning Module</h2>
+  <p>Browse step-by-step lessons and run Python examples instantly.</p>
+</header>
+
+<div class="learn-layout">
+
+  <!-- ⭐ SIDEBAR NAVIGATION -->
+  <aside class="lesson-sidebar">
+    <h4>Lessons</h4>
+    <ul id="lesson-list"></ul>
+  </aside>
+
+  <!-- ⭐ LOADING ANIMATION -->
+  <div id="lesson-loader" class="loader-wrapper">
+    <div class="loader"></div>
+    <p>Loading lessons...</p>
+  </div>
+
+  <!-- ⭐ LESSON AREA -->
+  <div id="lesson-area" class="grid-2" style="display:none;">
+
+    <!-- LEFT PANEL: LESSON CONTENT -->
+    <div class="lesson-panel slide-in-left">
+      <h3 id="lesson-title">Loading...</h3>
+      <p id="lesson-content" class="lesson-text"></p>
+
+      <div class="lesson-nav">
+        <button id="prev-btn" class="btn ghost-btn small">Previous</button>
+        <button id="next-btn" class="btn ghost-btn small">Next</button>
+      </div>
+    </div>
+
+    <!-- RIGHT PANEL: CODE RUNNER -->
+    <div class="code-panel slide-in-right">
+      <h4>Example Code</h4>
+      <textarea id="code-area" class="code-box" spellcheck="false"></textarea>
+
+      <button id="run-btn" class="btn primary-btn full-width">▶ Run Code</button>
+
+      <h4>Output</h4>
+      <pre id="output-box" class="output-box"></pre>
+    </div>
+
+  </div>
+</div>
+
+<!-- ⭐ LESSON COMPLETION MODAL -->
+<div id="lesson-modal" class="modal-overlay">
+  <div class="modal">
+    <h3>Lesson Completed 🎉</h3>
+    <p id="modal-lesson-name"></p>
+    <button id="close-modal" class="btn primary-btn full-width">Continue</button>
+  </div>
+</div>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="https://unpkg.com/skulpt@1.2.0/dist/skulpt.min.js"></script>
+<script src="https://unpkg.com/skulpt@1.2.0/dist/skulpt-stdlib.js"></script>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+{% endblock %}

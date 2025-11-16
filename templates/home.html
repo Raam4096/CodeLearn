@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block title %}CodeLearn - Home{% endblock %}
+
+{% block content %}
+
+<div class="home-hero fade-in-up">
+
+    <h1 class="hero-title">Master Python<br><span>One Lesson at a Time</span></h1>
+
+    <p class="hero-subtitle">
+        Interactive lessons, instant code execution, and smart quizzes designed 
+        to make learning Python simple, engaging, and fun.
+    </p>
+
+    <div class="home-actions">
+        <a href="{{ url_for('learn') }}" class="hero-btn primary-hero-btn">🚀 Start Learning</a>
+        <a href="{{ url_for('quiz') }}" class="hero-btn outline-hero-btn">🧠 Take Quiz</a>
+    </div>
+
+</div>
+
+{% endblock %}
